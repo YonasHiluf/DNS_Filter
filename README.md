@@ -22,12 +22,20 @@ Success means setting it up once and forgetting about it, with only the blocklis
 
 ```mermaid
 flowchart TD
-    A[App asks for a domain] --> B[My filter, running on the Mac]
+    A[App asks for a domain] --> B[DNS filter, running on the Mac]
     B --> C{On a blocklist or a lookalike?}
     C -- Yes --> D[Blocked: the lookup stops here]
     C -- No --> E[Forward to an upstream DNS server]
     E --> F[Return the answer to the app]
 ```
+
+## Workflow
+
+I'm using Kanban to manage this project. You can follow it on the [project board](https://github.com/users/YonasHiluf/projects/1/views/1).
+
+- Tickets move from **Todo** to **In Progress** to **Done**.
+- Only one ticket is in progress at a time.
+- Done means tested: a ticket closes only after I've seen it work.
 
 ## Note
 
