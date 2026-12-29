@@ -6,7 +6,7 @@ This project started with a cybersecurity meme about a fake copy of Amazon's web
 
 That concerned me. I can't tell the difference for the life of me, and I doubt even a high-level security engineer could by eye. I want my filter to catch this instead of relying on me to notice.
 
-![Two address bars that both appear to read amazon.com](images/amazon-lookalike.png)
+![Two address bars that both appear to read amazon.com](images/Background_section.png)
 
 Modern browsers block many of these lookalikes, so I don't claim this exact meme would work today, but it is what sparked this project.
 
